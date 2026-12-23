@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taha Yassine TOURBI · Portfolio Data</title>
+<meta name="description" content="Portfolio de Taha Yassine TOURBI, alternant data (BUT Science des Données). Recherche une alternance de 2 ans en Data Engineering, Full Stack ou IA à partir de septembre 2027, Lille.">
+<meta property="og:title" content="Taha Yassine TOURBI · Portfolio Data">
+<meta property="og:description" content="Data Engineering · Full Stack · IA — recherche alternance 2 ans, septembre 2027, Lille.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e1116'/><rect x='7' y='17' width='4' height='8' fill='%235ec4b6'/><rect x='14' y='11' width='4' height='14' fill='%23efcdba'/><rect x='21' y='6' width='4' height='19' fill='%23a99cf0'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="dot"></span>yassine<span class="mono">.tourbi</span></a>
+  <nav>
+    <a href="#parcours">Parcours</a>
+    <a href="#experience">Expérience</a>
+    <a href="#projets">Projets</a>
+    <a href="#competences">Compétences</a>
+    <a href="#contact" class="btn small">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="status"><span class="pulse"></span>Recherche alternance · 2 ans · septembre 2027 · Lille</p>
+      <h1>Taha Yassine <span class="accent">TOURBI</span></h1>
+      <p class="lead">Alternant data en BUT Science des Données. Je construis des chaînes de données <b>de la source à l'écran</b> : ingestion, modélisation, entrepôts, tableaux de bord, applications web et assistants IA.</p>
+      <div class="roles">
+        <span class="tag de">Data Engineering</span>
+        <span class="tag fs">Full Stack</span>
+        <span class="tag da">Data &amp; IA</span>
+      </div>
+      <div class="cta">
+        <div class="dropdown">
+          <button class="btn" id="cvBtn" aria-haspopup="true" aria-expanded="false">Télécharger mon CV ▾</button>
+          <div class="menu" id="cvMenu">
+            <a href="cv/CV_Yassine_TOURBI_Data_Engineer.pdf" target="_blank" rel="noopener"><i class="sw de"></i>Data Engineer</a>
+            <a href="cv/CV_Yassine_TOURBI_Full_Stack.pdf" target="_blank" rel="noopener"><i class="sw fs"></i>Développeur Full Stack</a>
+            <a href="cv/CV_Yassine_TOURBI_Product_Manager_IA.pdf" target="_blank" rel="noopener"><i class="sw da"></i>Product Manager IA &amp; Data</a>
+          </div>
+        </div>
+        <a class="btn ghost" href="https://github.com/tourbiriad26-hub" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+
+    <div class="console" aria-label="Requête SQL de présentation">
+      <div class="console-bar"><i></i><i></i><i></i><span>recherche_alternance.sql</span></div>
+      <pre class="sql" id="sql"></pre>
+      <div class="result" id="result" hidden>
+        <table>
+          <thead><tr><th>candidat</th><th>profils</th><th>contrat</th><th>début</th></tr></thead>
+          <tbody><tr><td>T. Y. Tourbi</td><td>DE · Full Stack · IA</td><td>alternance 2 ans</td><td>2027-09</td></tr></tbody>
+        </table>
+        <p class="meta">1 ligne retournée · <span class="ok">✔ disponible</span></p>
+      </div>
+      <img class="avatar" src="assets/photo.jpg" alt="Photo de Taha Yassine TOURBI">
+    </div>
+  </section>
+
+  <!-- KPIs -->
+  <section class="kpis" id="kpis"></section>
+
+  <!-- PARCOURS -->
+  <section id="parcours">
+    <h2 class="title"><span class="mono">01</span> Parcours <small>mon chemin, vu comme un pipeline</small></h2>
+    <div class="pipeline" id="pipeline"></div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <h2 class="title"><span class="mono">02</span> Expérience <small>Agence de Développement et d'Urbanisme de Lille Métropole</small></h2>
+    <div class="gantt" id="gantt"></div>
+    <div class="jobs">
+      <article class="job">
+        <header><h3>Alternant Data &amp; IA</h3><span class="when">sept. 2026 → août 2027</span></header>
+        <p class="where">ADULM, Lille · Pôle Cartographie, Géomatique et Statistique</p>
+        <ul>
+          <li><b>Assistant IA text-to-SQL</b> : une question en français devient une requête SQL sur PostgreSQL puis une réponse rédigée (Python, LangChain, API LLM, Streamlit).</li>
+          <li>Fiabilité : questions de test par thématique, routage vers 6 contextes métier, moins de tokens, bascule automatique entre API.</li>
+          <li>Cadrage cybersécurité avec la DSI de la MEL : lecture seule, périmètre de tables limité.</li>
+          <li>Refonte du modèle (tables de faits et datasets par thème) : temps de chargement des tableaux de bord fortement réduit.</li>
+          <li>Retours partenaires priorisés : brique QPV, export des indicateurs, catalogue de données, validés par la direction.</li>
+          <li>Groupe de travail IA de l'agence : cartographie des cas d'usage, fiches pratiques.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <header><h3>Data Analyst · stage 6 mois</h3><span class="when">avr. 2026 → sept. 2026</span></header>
+        <p class="where">ADULM, Lille · Observatoire Métropolitain de l'Emploi</p>
+        <ul>
+          <li><b>Chaîne de données complète</b> : PostgreSQL, transformations dbt, modèle en étoile, Apache Superset.</li>
+          <li>Sources INSEE, URSSAF, France Travail · mailles Commune, EPCI, SCoT, Région · versioning Git.</li>
+          <li>Benchmark Power BI / Apache Superset présenté à la MEL : Superset retenu.</li>
+          <li>Site web de l'observatoire (HTML, CSS, JavaScript) : 6 tableaux de bord et filtres territoriaux.</li>
+          <li>Recueil des besoins avec les partenaires, points réguliers avec les responsables de pôles.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projets">
+    <h2 class="title"><span class="mono">03</span> Projets <small>tout ce que j'ai réalisé, pro, perso et en formation</small></h2>
+    <div class="toolbar">
+      <div class="query mono">
+        <span class="kw">SELECT</span> * <span class="kw">FROM</span> projets <span class="kw">WHERE</span>
+        <input id="search" type="search" placeholder="stack, titre… ex. python, sql, dbt" aria-label="Rechercher un projet">
+      </div>
+      <div class="chips" id="chipsProfile" role="group" aria-label="Filtrer par profil">
+        <button data-v="all" class="on">Tous</button>
+        <button data-v="de"><i class="sw de"></i>Data Engineering</button>
+        <button data-v="fs"><i class="sw fs"></i>Full Stack</button>
+        <button data-v="da"><i class="sw da"></i>Data &amp; IA</button>
+      </div>
+      <div class="chips" id="chipsType" role="group" aria-label="Filtrer par origine">
+        <button data-v="all" class="on">Toutes origines</button>
+        <button data-v="pro">Pro</button>
+        <button data-v="perso">Perso</button>
+        <button data-v="BUT 1">BUT 1</button>
+        <button data-v="BUT 2">BUT 2</button>
+      </div>
+      <div class="view">
+        <span class="mono count" id="count"></span>
+        <button id="viewCards" class="on" aria-label="Vue cartes">▦ cartes</button>
+        <button id="viewTable" aria-label="Vue table">☰ table</button>
+      </div>
+    </div>
+    <div id="cards" class="cards"></div>
+    <div id="table" class="table-wrap" hidden></div>
+  </section>
+
+  <!-- COMPETENCES -->
+  <section id="competences">
+    <h2 class="title"><span class="mono">04</span> Compétences <small>calculées à partir de mes projets</small></h2>
+    <div class="skills-grid">
+      <div class="panel">
+        <h3>Technologies les plus utilisées <span class="muted">nb de projets</span></h3>
+        <div id="barchart"></div>
+      </div>
+      <div class="panel">
+        <h3>Répartition par profil</h3>
+        <div id="donut"></div>
+        <div class="stack-groups">
+          <div><h4><i class="sw de"></i>Data Engineering</h4><p>SQL (PostgreSQL, SQL Server, Oracle) · Python · dbt · SSIS · ODI · Snowflake · modèle en étoile · SCD2 · Docker · GitHub Actions</p></div>
+          <div><h4><i class="sw fs"></i>Full Stack</h4><p>HTML · CSS · JavaScript · Python · Streamlit · API REST · bases relationnelles · Git · GitHub Pages</p></div>
+          <div><h4><i class="sw da"></i>Data &amp; IA</h4><p>LangChain · API LLM · text-to-SQL · Power BI · Superset · SAS · R · ACM, CAH, régression</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2 class="title"><span class="mono">05</span> Contact</h2>
+    <div class="contact-card">
+      <div>
+        <p class="big">Vous recrutez un alternant data pour <b>2 ans</b> à partir de <b>septembre 2027</b> ?</p>
+        <p class="muted">Cycle ingénieur (ISIA – Polytech Lille) ou Master Data &amp; IA en alternance · Lille et métropole · Permis B</p>
+      </div>
+      <div class="links">
+        <a class="btn" href="mailto:yassine.tourbi.etu@univ-lille.fr">yassine.tourbi.etu@univ-lille.fr</a>
+        <a class="btn ghost" href="https://github.com/tourbiriad26-hub" target="_blank" rel="noopener">github.com/tourbiriad26-hub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="mono">-- 100 % HTML/CSS/JS · données : data/projects.json · hébergé sur GitHub Pages</span>
+  <span>© 2026 Taha Yassine TOURBI</span>
+</footer>
+
+<dialog id="modal"><div id="modalBody"></div><button class="close" id="modalClose" aria-label="Fermer">✕</button></dialog>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,703 @@
+[
+ {
+  "id": "ome",
+  "type": "pro",
+  "title": "Observatoire Métropolitain de l'Emploi",
+  "short": "Chaîne de données complète pour la MEL et ses partenaires de l'emploi : PostgreSQL, dbt, modèle en étoile, Apache Superset et site web de 6 tableaux de bord.",
+  "level": "BUT 3",
+  "semester": "Stage + alternance",
+  "date": "2026-2027",
+  "profiles": [
+   "de",
+   "fs",
+   "da"
+  ],
+  "category": "Expérience pro",
+  "stack": [
+   "PostgreSQL",
+   "dbt",
+   "Git",
+   "Apache Superset",
+   "HTML5",
+   "CSS3",
+   "JavaScript"
+  ],
+  "team": "ADULM · Pôle Cartographie, Géomatique et Statistique",
+  "context": "Projet lancé en 2025 à la demande de la Métropole Européenne de Lille : un outil commun pour suivre l'emploi sur le territoire, avec des chiffres fiables, à jour et consultables sans compétences techniques.",
+  "bullets": [
+   "Modèle en étoile sous dbt et PostgreSQL : sources INSEE, URSSAF et France Travail, mailles Commune, EPCI, SCoT et Région.",
+   "Indicateurs vérifiés par rapport aux chiffres publiés par l'INSEE avant mise en ligne.",
+   "Benchmark Power BI / Apache Superset présenté à la MEL : choix de Superset validé.",
+   "Site web (HTML, CSS, JavaScript) intégrant 6 tableaux de bord thématiques et des filtres territoriaux.",
+   "Refonte en plusieurs tables de faits et jeux de données thématiques : temps de chargement fortement réduit.",
+   "Nouvelles briques demandées par les partenaires : QPV, export des indicateurs, catalogue de données."
+  ],
+  "kpis": [
+   [
+    "6",
+    "tableaux de bord"
+   ],
+   [
+    "3",
+    "producteurs de données"
+   ],
+   [
+    "4",
+    "mailles territoriales"
+   ]
+  ]
+ },
+ {
+  "id": "chatbot",
+  "type": "pro",
+  "title": "Assistant IA text-to-SQL pour l'Observatoire",
+  "short": "Prototype qui transforme une question en français en requête SQL sur PostgreSQL, puis rédige la réponse.",
+  "level": "BUT 3",
+  "semester": "Alternance",
+  "date": "2026",
+  "profiles": [
+   "fs",
+   "da"
+  ],
+  "category": "Expérience pro",
+  "stack": [
+   "Python",
+   "LangChain",
+   "API LLM",
+   "Streamlit",
+   "PostgreSQL"
+  ],
+  "team": "ADULM · présenté à la DSI de la MEL",
+  "context": "Tester si un modèle de langage peut rendre les données de l'emploi accessibles à des personnes qui ne connaissent pas la base, de façon fiable et sécurisée.",
+  "bullets": [
+   "Chaîne question → SQL → exécution → réponse rédigée, interface Streamlit.",
+   "Jeu de questions de test par thématique pour mesurer la fiabilité.",
+   "Routage vers 6 contextes métier : meilleures réponses et moins de tokens consommés.",
+   "Bascule automatique entre API LLM en cas de quota atteint.",
+   "Cadrage cybersécurité avec la DSI : accès en lecture seule, périmètre de tables limité."
+  ],
+  "kpis": [
+   [
+    "6",
+    "contextes métier"
+   ],
+   [
+    "2",
+    "API LLM"
+   ],
+   [
+    "1",
+    "prototype"
+   ]
+  ]
+ },
+ {
+  "id": "vlille",
+  "type": "perso",
+  "title": "Pipeline de données automatisé V'lille",
+  "short": "Collecte quotidienne des stations V'lille via l'API Open Data de la MEL, chargement Snowflake, modèles et tests dbt, Docker et GitHub Actions.",
+  "level": "Perso",
+  "semester": "",
+  "date": "2026",
+  "profiles": [
+   "de",
+   "fs"
+  ],
+  "category": "Data Engineering",
+  "stack": [
+   "Python",
+   "API REST",
+   "Snowflake",
+   "dbt",
+   "Docker",
+   "GitHub Actions"
+  ],
+  "team": "Projet personnel",
+  "context": "Projet personnel pour pratiquer une stack data moderne de bout en bout, sur des données ouvertes de la métropole lilloise.",
+  "bullets": [
+   "Extraction en Python depuis l'API Open Data de la MEL.",
+   "Chargement dans Snowflake, modélisation et tests qualité avec dbt.",
+   "Conteneurisation Docker et exécution quotidienne planifiée via GitHub Actions (CI/CD)."
+  ],
+  "kpis": [
+   [
+    "1×/jour",
+    "exécution"
+   ],
+   [
+    "4",
+    "briques"
+   ],
+   [
+    "CI/CD",
+    "GitHub Actions"
+   ]
+  ]
+ },
+ {
+  "id": "dwh-python",
+  "repo": "dwh-chinook-etl-python-sqlserver",
+  "title": "Data Warehouse multi-sources : ETL Python & SQL Server (SCD2)",
+  "short": "Pipeline ETL complet en Python (pandas, SQLAlchemy) vers SQL Server : DSA → ODS → DWH, historisation SCD2 et tableau de bord Power BI.",
+  "level": "BUT 2",
+  "semester": "S4",
+  "date": "2026",
+  "profiles": [
+   "de",
+   "fs"
+  ],
+  "category": "Data Engineering",
+  "stack": [
+   "Python",
+   "pandas",
+   "SQLAlchemy",
+   "SQL Server",
+   "Oracle",
+   "Power BI",
+   "SCD2"
+  ],
+  "team": "Binôme avec Salim El Ghelbzouri",
+  "context": "SAE 4 VCOD 01 – Système d'information décisionnel. Après une première chaîne sous Oracle/ODI, refaire toute l'alimentation avec des outils choisis librement et intégrer une seconde source (magasin physique).",
+  "bullets": [
+   "Pipeline orchestré en 3 scripts Python (ETL_DSA → ETL_ODS → ETL_DWH) lancés par un orchestrateur unique avec arrêt en cas d'erreur.",
+   "Intégration de deux sources : base Chinook (ventes en ligne) et base Magasin (Oracle), avec une dimension Dim_Channel pour tracer l'origine de chaque vente.",
+   "Slowly Changing Dimension de type 2 sur Dim_Track (date début, date fin, flag actif) pour historiser les changements de prix.",
+   "Dimension date générée en pandas (2009-2026), rechargement idempotent (purge + RESEED des clés techniques).",
+   "Tableau de bord Power BI de 5 pages : synthèse, ventes, catalogue, clients, employés."
+  ],
+  "kpis": [
+   [
+    "3",
+    "zones (DSA/ODS/DWH)"
+   ],
+   [
+    "2",
+    "sources intégrées"
+   ],
+   [
+    "5",
+    "pages Power BI"
+   ]
+  ],
+  "type": "but",
+  "url": "https://github.com/tourbiriad26-hub/dwh-chinook-etl-python-sqlserver"
+ },
+ {
+  "id": "dwh-odi",
+  "repo": "dwh-chinook-oracle-odi",
+  "title": "Conception d'un Data Warehouse : Oracle & ODI",
+  "short": "De la base opérationnelle Chinook au modèle en étoile : MCD/MLD, requêtes d'exploration, zones DSA/ODS/DWH alimentées avec Oracle Data Integrator.",
+  "level": "BUT 2",
+  "semester": "S3",
+  "date": "2025",
+  "profiles": [
+   "de"
+  ],
+  "category": "Data Engineering",
+  "stack": [
+   "Oracle",
+   "ODI",
+   "SQL",
+   "Modélisation en étoile",
+   "Looping",
+   "Excalidraw"
+  ],
+  "team": "Binôme avec Salim El Ghelbzouri",
+  "context": "SAE 3.02 – Intégration de données dans un data warehouse, en 9 livrables successifs, de la conception à la restitution.",
+  "bullets": [
+   "Rétro-conception de la base Chinook (MCD/MLD sous Looping) et dictionnaire de données.",
+   "Requêtes SQL d'exploration pour identifier les axes d'analyse (pays, clients, genres, chiffre d'affaires).",
+   "Architecture en couches : DSA (transit et nettoyage), ODS (historisation), DWH (modèle en étoile).",
+   "Interfaces, procédures et packages ODI pour alimenter chaque zone.",
+   "Contrôles qualité : comparaison des volumétries source / cible à chaque étape."
+  ],
+  "kpis": [
+   [
+    "9",
+    "livrables"
+   ],
+   [
+    "3",
+    "zones ETL"
+   ],
+   [
+    "1",
+    "modèle en étoile"
+   ]
+  ],
+  "type": "but",
+  "url": "https://github.com/tourbiriad26-hub/dwh-chinook-oracle-odi"
+ },
+ {
+  "id": "ssis",
+  "repo": "ssis-datawarehouse-clinique",
+  "title": "Alimentation d'un Data Warehouse avec SSIS",
+  "short": "Entrepôt de données d'une clinique vétérinaire sous SQL Server, alimenté par des packages SSIS (dimensions temps, localisation, animal, article et table de faits).",
+  "level": "BUT 2",
+  "semester": "S3",
+  "date": "2025",
+  "profiles": [
+   "de"
+  ],
+  "category": "Data Engineering",
+  "stack": [
+   "SQL Server",
+   "SSIS",
+   "Visual Studio",
+   "T-SQL",
+   "Modélisation en étoile"
+  ],
+  "team": "Projet individuel",
+  "context": "Étude de cas : un chef de clinique veut analyser le CA (traitements, médicaments), les visites, les clients et les animaux par période, zone géographique, type et race d'animal.",
+  "bullets": [
+   "Modèle en étoile conçu à partir des besoins d'analyse (trimestre, semestre, année, ville, département, type et race).",
+   "Script de création de l'entrepôt DW_CLINIQUE sous SQL Server.",
+   "Un package SSIS par dimension (Temps, Localisation, Animal, Article) et un package pour la table de faits.",
+   "Projet Visual Studio Integration Services déployable (.ispac)."
+  ],
+  "kpis": [
+   [
+    "5",
+    "packages SSIS"
+   ],
+   [
+    "4",
+    "dimensions"
+   ],
+   [
+    "1",
+    "table de faits"
+   ]
+  ],
+  "type": "but",
+  "url": "https://github.com/tourbiriad26-hub/ssis-datawarehouse-clinique"
+ },
+ {
+  "id": "python-cinema",
+  "repo": "python-analyse-cinema-sncf",
+  "title": "Module Python d'analyse de données : cinémas & SNCF",
+  "short": "Bibliothèque de fonctions Python documentées (chargement, filtres, aperçus, statistiques) appliquée aux établissements cinématographiques et aux métiers SNCF, avec notebooks et Power BI.",
+  "level": "BUT 1",
+  "semester": "S2",
+  "date": "2025",
+  "profiles": [
+   "fs",
+   "de"
+  ],
+  "category": "Développement Python",
+  "stack": [
+   "Python",
+   "Jupyter",
+   "pandas",
+   "CSV",
+   "Power BI"
+  ],
+  "team": "Binôme avec M. Meskine",
+  "context": "SAE de programmation : écrire un module réutilisable pour charger et interroger des jeux de données ouverts, à partir d'un cahier des spécifications.",
+  "bullets": [
+   "Module module_cinema.py : chargement CSV paramétrable (colonnes, plages de lignes), filtres multi-critères, filtres par condition, aperçus.",
+   "Fonctions documentées (docstrings) et conçues pour être réutilisées sur plusieurs jeux de données.",
+   "Notebooks d'analyse sur les établissements cinématographiques français (fréquentation, programmation, équipement).",
+   "Rapport Power BI construit sur les mêmes données."
+  ],
+  "kpis": [
+   [
+    "29",
+    "fonctions"
+   ],
+   [
+    "5",
+    "jeux de données"
+   ],
+   [
+    "2",
+    "notebooks"
+   ]
+  ],
+  "type": "but",
+  "url": "https://github.com/tourbiriad26-hub/python-analyse-cinema-sncf"
+ },
+ {
+  "id": "web",
+  "repo": "web-projet-tour-de-france",
+  "title": "Site web de présentation d'un projet data (HTML/CSS)",
+  "short": "Page web statique qui présente la base de données du Tour de France : conception, MCD, requêtes, formulaires et états.",
+  "level": "BUT 1",
+  "semester": "S2",
+  "date": "2025",
+  "profiles": [
+   "fs"
+  ],
+  "category": "Développement web",
+  "stack": [
+   "HTML5",
+   "CSS3"
+  ],
+  "team": "Projet individuel",
+  "context": "SAE web : restituer un projet de base de données sous forme de page web structurée et stylée.",
+  "bullets": [
+   "Structure sémantique HTML en sections (introduction, conception, implémentation, requêtes, interface).",
+   "Feuille de style CSS dédiée et mise en page des captures (MCD, requêtes, formulaires, états).",
+   "Publiable directement sur GitHub Pages."
+  ],
+  "kpis": [
+   [
+    "1",
+    "page web"
+   ],
+   [
+    "15",
+    "visuels"
+   ],
+   [
+    "0",
+    "framework"
+   ]
+  ],
+  "pages": "PAGE_SAE/Taha_Yassine_TOURBI.html",
+  "type": "but",
+  "url": "https://github.com/tourbiriad26-hub/web-projet-tour-de-france",
+  "demo": "https://tourbiriad26-hub.github.io/web-projet-tour-de-france/"
+ },
+ {
+  "id": "tdf",
+  "repo": "bdd-tour-de-france-2022",
+  "title": "Base de données relationnelle : Tour de France 2022",
+  "short": "Conception (règles de gestion, dépendances fonctionnelles, MCD) et implémentation d'une base Access avec script SQL, requêtes, formulaires et états.",
+  "level": "BUT 1",
+  "semester": "S2",
+  "date": "2025",
+  "profiles": [
+   "de",
+   "fs"
+  ],
+  "category": "Bases de données",
+  "stack": [
+   "SQL",
+   "MS Access",
+   "Looping",
+   "Excel"
+  ],
+  "team": "Projet individuel",
+  "context": "SAE 2.01 – Conception et implémentation d'une base de données à partir de données réelles (letour.fr, France Bleu, RTL).",
+  "bullets": [
+   "Inventaire des données, règles de gestion et dépendances fonctionnelles.",
+   "MCD sous Looping : éditions, coureurs, équipes, étapes, participations, exclusions.",
+   "Script SQL de création et import des données de l'édition 2022 avec intégrité référentielle.",
+   "Requêtes d'exploitation, interface utilisateur (formulaires, menu) et états imprimables."
+  ],
+  "kpis": [
+   [
+    "7",
+    "entités"
+   ],
+   [
+    "1",
+    "script SQL"
+   ],
+   [
+    "2022",
+    "édition"
+   ]
+  ],
+  "type": "but",
+  "url": "https://github.com/tourbiriad26-hub/bdd-tour-de-france-2022"
+ },
+ {
+  "id": "insee",
+  "repo": "challenge-insee-powerbi",
+  "title": "Challenge INSEE : la jeunesse dans le Nord (Power BI)",
+  "short": "Tableau de bord Power BI sur la scolarisation, l'emploi et le chômage des jeunes, comparaison Nord / France entre 2010 et 2021.",
+  "level": "BUT 2",
+  "semester": "",
+  "date": "2025",
+  "profiles": [
+   "da"
+  ],
+  "category": "Data Analyse & BI",
+  "stack": [
+   "Power BI",
+   "Excel",
+   "Données INSEE"
+  ],
+  "team": "Travail d'équipe",
+  "context": "Challenge INSEE : formuler une problématique, choisir des indicateurs et produire une restitution visuelle.",
+  "bullets": [
+   "Problématique et choix d'indicateurs (scolarisation, sans diplôme, emploi, chômage par tranche d'âge).",
+   "Préparation des données sous Excel et cartes territoriales.",
+   "Tableau de bord Power BI comparant le Nord et la France."
+  ],
+  "kpis": [
+   [
+    "3",
+    "thèmes"
+   ],
+   [
+    "2010-2021",
+    "période"
+   ],
+   [
+    "1",
+    "dashboard"
+   ]
+  ],
+  "type": "but",
+  "url": "https://github.com/tourbiriad26-hub/challenge-insee-powerbi"
+ },
+ {
+  "id": "acm",
+  "repo": "analyse-multivariee-acm-cah-sas",
+  "title": "Analyse multivariée : ACM et classification (SAS)",
+  "short": "Analyse des correspondances multiples et classification ascendante hiérarchique sur 250 décorateurs et 16 variables qualitatives (étude JARDIMOB).",
+  "level": "BUT 2",
+  "semester": "S4",
+  "date": "2026",
+  "profiles": [
+   "da"
+  ],
+  "category": "Statistique & Data Science",
+  "stack": [
+   "SAS",
+   "PROC CORRESP",
+   "ACM",
+   "CAH",
+   "Excel"
+  ],
+  "team": "Projet individuel",
+  "context": "SAE de reporting d'une analyse multivariée : étude de la perception de produits de jardinage par des professionnels.",
+  "bullets": [
+   "Passage du codage condensé (250 × 16) au tableau disjonctif complet (250 × 37).",
+   "ACM sous SAS (variables actives et supplémentaires), interprétation des axes factoriels.",
+   "CAH : 3 classes retenues (27 % de l'inertie inter-classes) et tableaux de spécificité.",
+   "Rapport de synthèse rédigé pour un public non statisticien."
+  ],
+  "kpis": [
+   [
+    "250",
+    "individus"
+   ],
+   [
+    "37",
+    "modalités"
+   ],
+   [
+    "3",
+    "classes"
+   ]
+  ],
+  "type": "but",
+  "url": "https://github.com/tourbiriad26-hub/analyse-multivariee-acm-cah-sas"
+ },
+ {
+  "id": "reg-cinema",
+  "repo": "modelisation-regression-cinema-sas",
+  "title": "Modélisation statistique de la fréquentation des cinémas (SAS)",
+  "short": "Régression linéaire sur les entrées 2022 des cinémas : sélection de variables, tests sur les résidus, transformations et observations influentes.",
+  "level": "BUT 2",
+  "semester": "S4",
+  "date": "2026",
+  "profiles": [
+   "da"
+  ],
+  "category": "Statistique & Data Science",
+  "stack": [
+   "SAS",
+   "PROC REG",
+   "Régression",
+   "Excel"
+  ],
+  "team": "Projet individuel",
+  "context": "SAE 4.EMS.01 – Modélisation : expliquer la fréquentation des établissements cinématographiques à partir de données ouvertes du CNC.",
+  "bullets": [
+   "Analyse descriptive et matrice de corrélations sur 17 variables explicatives.",
+   "Sélection de modèle par R² et stepwise, régression simple sur le nombre de fauteuils.",
+   "Test de normalité des résidus puis transformations de Y (racine, log, racine cubique).",
+   "Détection des observations atypiques et influentes."
+  ],
+  "kpis": [
+   [
+    "17",
+    "variables testées"
+   ],
+   [
+    "3",
+    "transformations"
+   ],
+   [
+    "2022",
+    "données"
+   ]
+  ],
+  "type": "but",
+  "url": "https://github.com/tourbiriad26-hub/modelisation-regression-cinema-sas"
+ },
+ {
+  "id": "clinique-s1",
+  "repo": "sql-reporting-clinique-veterinaire",
+  "title": "Reporting SQL sur une base relationnelle (clinique vétérinaire)",
+  "short": "Implémentation d'un schéma relationnel sous Access, requêtes SQL d'exploration et de calcul d'indicateurs, puis états de reporting.",
+  "level": "BUT 1",
+  "semester": "S1",
+  "date": "2024",
+  "profiles": [
+   "de",
+   "da"
+  ],
+  "category": "Bases de données",
+  "stack": [
+   "SQL",
+   "MS Access"
+  ],
+  "team": "Projet individuel",
+  "context": "SAE 1.01 – Création de reporting à partir de données stockées dans un SGBD relationnel.",
+  "bullets": [
+   "Identification des clés primaires et étrangères de 7 tables (animaux, clients, visites, traitements, médicaments…).",
+   "Implémentation du schéma et des relations sous Access.",
+   "Requêtes SQL : sélections, jointures, agrégations et sous-requêtes.",
+   "États de reporting pour le suivi de l'activité."
+  ],
+  "kpis": [
+   [
+    "7",
+    "tables"
+   ],
+   [
+    "50+",
+    "requêtes SQL"
+   ],
+   [
+    "1",
+    "base Access"
+   ]
+  ],
+  "type": "but",
+  "url": "https://github.com/tourbiriad26-hub/sql-reporting-clinique-veterinaire"
+ },
+ {
+  "id": "sncf-s1",
+  "repo": "python-app-donnees-sncf",
+  "title": "Application Python en ligne de commande : données SNCF",
+  "short": "Programme interactif qui charge, affiche, renomme, filtre et exporte les données d'effectifs et de recrutement de la SNCF.",
+  "level": "BUT 1",
+  "semester": "S1",
+  "date": "2024",
+  "profiles": [
+   "fs"
+  ],
+  "category": "Développement Python",
+  "stack": [
+   "Python",
+   "CSV",
+   "Excel"
+  ],
+  "team": "Projet individuel",
+  "context": "SAE de programmation : cahier des charges, conception puis développement d'une application de manipulation de données.",
+  "bullets": [
+   "Menu interactif : chargement CSV, affichage formaté, renommage de variables.",
+   "Recherche par un ou plusieurs critères saisis par l'utilisateur.",
+   "Export des résultats en CSV et dictionnaire de données."
+  ],
+  "kpis": [
+   [
+    "2",
+    "jeux de données"
+   ],
+   [
+    "10",
+    "fonctions"
+   ],
+   [
+    "1",
+    "CLI"
+   ]
+  ],
+  "type": "but",
+  "url": "https://github.com/tourbiriad26-hub/python-app-donnees-sncf"
+ },
+ {
+  "id": "stats-b1",
+  "repo": "statistiques-excel-sas",
+  "title": "Statistique descriptive, estimation et régression (Excel & SAS)",
+  "short": "Analyses exploratoires, intervalles de confiance, ajustements linéaires et non linéaires et reporting Excel.",
+  "level": "BUT 1",
+  "semester": "S1-S2",
+  "date": "2024-2025",
+  "profiles": [
+   "da"
+  ],
+  "category": "Statistique & Data Science",
+  "stack": [
+   "Excel",
+   "SAS",
+   "PROC SGPLOT",
+   "Statistique"
+  ],
+  "team": "Projets individuels et en binôme",
+  "context": "Ensemble de SAE statistiques de première année.",
+  "bullets": [
+   "Analyse exploratoire de 500 salariés (âge, sexe, avis) : indicateurs de position et de dispersion.",
+   "Intervalles de confiance à 90, 95 et 99 % sur l'âge moyen.",
+   "Régression prix / superficie de 100 maisons : R² = 0,86, comparaison par secteur.",
+   "Tableaux de bord de reporting sous Excel et graphiques SAS (PROC SGPLOT)."
+  ],
+  "kpis": [
+   [
+    "500",
+    "individus"
+   ],
+   [
+    "R² 0,86",
+    "régression"
+   ],
+   [
+    "3",
+    "SAE"
+   ]
+  ],
+  "type": "but",
+  "url": "https://github.com/tourbiriad26-hub/statistiques-excel-sas"
+ },
+ {
+  "id": "portfolio",
+  "type": "perso",
+  "title": "Ce portfolio",
+  "short": "Site statique HTML / CSS / JavaScript sans framework, déployé sur GitHub Pages, contenu chargé depuis un fichier JSON et graphiques générés en SVG.",
+  "level": "Perso",
+  "semester": "",
+  "date": "2026",
+  "profiles": [
+   "fs"
+  ],
+  "category": "Développement web",
+  "stack": [
+   "HTML5",
+   "CSS3",
+   "JavaScript",
+   "SVG",
+   "GitHub Pages"
+  ],
+  "team": "Projet personnel",
+  "context": "Rassembler tous mes projets au même endroit, avec une présentation pensée comme un produit data.",
+  "bullets": [
+   "Données des projets dans un fichier JSON unique, aussi utilisé pour générer les README des dépôts.",
+   "Filtres par profil et par année, recherche, vue cartes ou vue table.",
+   "Graphiques (fréquence des technologies, frise du parcours) générés en SVG sans librairie."
+  ],
+  "kpis": [
+   [
+    "0",
+    "framework"
+   ],
+   [
+    "16",
+    "projets"
+   ],
+   [
+    "100 %",
+    "statique"
+   ]
+  ],
+  "repo": "tourbiriad26-hub.github.io",
+  "url": "https://github.com/tourbiriad26-hub/tourbiriad26-hub.github.io"
+ }
+]
